@@ -1,0 +1,12 @@
+node_modules
+.next
+.env*
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+public/ocr/
+
+.owner-secret
+public/hi-juice-payment.png
+.DS_Store
+!.env.example

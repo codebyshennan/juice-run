@@ -1,0 +1,41 @@
+{
+  "name": "juice-run",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --experimental-strip-types --test test.mjs",
+    "migrate": "node --env-file-if-exists=.env.local migrate.mjs",
+    "integration": "node integration.mjs",
+    "mobile": "node mobile.mjs",
+    "qa": "node --env-file=.env.qa node_modules/next/dist/bin/next start -H 127.0.0.1 -p 3218",
+    "prebuild": "node ocr-assets.mjs",
+    "predev": "node ocr-assets.mjs",
+    "seed": "node --env-file-if-exists=.env.local setup-revl.mjs"
+  },
+  "dependencies": {
+    "@tesseract.js-data/vie": "^1.0.0",
+    "next": "^15.5.29",
+    "postgres": "^4.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "0.35.6",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "postcss": "8.5.35"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "license": "MIT"
+}
